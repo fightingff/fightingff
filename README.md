@@ -1,6 +1,6 @@
-- 👋 Hi, I’m ff
-- 👀 I enjoy basketball and is interested in AI
-- 🌱 I’m currently learning & fighting in ZJU as a CS student
+- 👋 Hi, I’m Minghao Feng
+- 👀 I enjoy basketball and is interested in physics-informed AI
+- 🌱 I’m currently learning in CAD, ZJU
 
 <!---
 fightingff/fightingff is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
