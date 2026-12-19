@@ -1,8 +1,5 @@
-- 👋 Hi, I’m Minghao Feng
-- 👀 I enjoy basketball and is interested in physics-informed AI
-- 🌱 I’m currently learning in CAD, ZJU
+[![Minghao Feng · CAD, Zhejiang University. Open the interactive homepage.](https://fightingff.github.io/assets/profile.png)](https://fightingff.github.io/)
 
-<!---
-fightingff/fightingff is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+I’m **Minghao Feng**, a student at **Zhejiang University** interested in physics-informed AI. Away from my desk, I love playing basketball.
+
+[**Explore the particles in 3D ↗**](https://fightingff.github.io/) &nbsp; · &nbsp; [中文主页 ↗](https://fightingff.github.io/?lang=zh)
